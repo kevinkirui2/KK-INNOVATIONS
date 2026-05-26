@@ -1,0 +1,75 @@
+/* ===== BASE RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* ===== THEME VARIABLES ===== */
+:root {
+  --background: #0b0f19;
+  --foreground: #ffffff;
+
+  --card: #111827;
+  --border: #1f2937;
+
+  --primary: #6366f1;
+  --primary-foreground: #ffffff;
+
+  --secondary: #1f2937;
+  --secondary-foreground: #ffffff;
+
+  --muted-foreground: #9ca3af;
+
+  --whatsapp: #25D366;
+  --whatsapp-foreground: #000000;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, #6366f1, #ec4899);
+  --gradient-card: linear-gradient(135deg, rgba(99,102,241,0.1), rgba(236,72,153,0.1));
+
+  /* Shadows */
+  --shadow-card: 0 10px 30px rgba(0,0,0,0.3);
+  --shadow-elegant: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* ===== TAILWIND COMPATIBILITY HELPERS ===== */
+.bg-background { background-color: var(--background); }
+.text-foreground { color: var(--foreground); }
+
+.bg-card { background-color: var(--card); }
+.border-border { border-color: var(--border); }
+
+.text-muted-foreground { color: var(--muted-foreground); }
+
+.bg-primary { background-color: var(--primary); }
+.text-primary-foreground { color: var(--primary-foreground); }
+
+.bg-secondary { background-color: var(--secondary); }
+.text-secondary-foreground { color: var(--secondary-foreground); }
+
+.bg-whatsapp { background-color: var(--whatsapp); }
+.text-whatsapp-foreground { color: var(--whatsapp-foreground); }
+
+/* Gradient helpers */
+.shadow-\[var\(--shadow-card\)\] {
+  box-shadow: var(--shadow-card);
+}
+
+.shadow-\[var\(--shadow-elegant\)\] {
+  box-shadow: var(--shadow-elegant);
+}
+
+.bg-\[var\(--gradient-hero\)\] {
+  background-image: var(--gradient-hero);
+}
+
+.bg-\[var\(--gradient-card\)\] {
+  background-image: var(--gradient-card);
+}
